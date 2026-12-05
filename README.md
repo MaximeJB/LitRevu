@@ -1,4 +1,4 @@
-# LITRevu - Plateforme de Critiques Littéraires
+# LITRevu - Plateforme de critiques littéraires
 
 LITRevu est une application web développée avec Django qui permet à une communauté d'utilisateurs de publier des critiques de livres ou d'articles, de consulter des critiques existantes et de solliciter des critiques à la demande.
 
@@ -24,7 +24,7 @@ Le flux affiche les billets et avis de tous les utilisateurs suivis, les billets
 
 ## 📋 Prérequis
 
-- Python 3.8 ou supérieur
+- Python 3.10 ou supérieur
 - pip (gestionnaire de paquets Python)
 - Git
 
@@ -33,7 +33,7 @@ Le flux affiche les billets et avis de tous les utilisateurs suivis, les billets
 ### 1. Cloner le repository
 
 ```bash
-git clone https://github.com/votre-username/litrevu.git
+git clone https://github.com/MaximeJB/litrevu.git
 cd litrevu
 ```
 
@@ -65,14 +65,7 @@ python manage.py migrate
 python manage.py createsuperuser
 ```
 
-### 5. Charger les données de test
-
-```bash
-# Charger les fixtures avec des données de démonstration
-python manage.py loaddata fixtures/sample_data.json
-```
-
-### 6. Lancer le serveur de développement
+### 5. Lancer le serveur de développement
 
 ```bash
 python manage.py runserver
@@ -84,12 +77,12 @@ L'application sera accessible à l'adresse : `http://127.0.0.1:8000/`
 
 ```
 litrevu/
-├── litrevu/          # Configuration principale du projet
-├── Comment/          # App de gestion des utilisateurs
-├── Review /          # App principale (billets et critiques)
-├── UserCustom /      # Modèle utilisateur personnalisé 
-├── UserFollows /     # Logique du following
-├── Tickets /         # Modèle des demandes de critique
+├── LitRevu/          # Configuration principale du projet
+├── Comment/          # App des commentaires sur les critiques
+├── Review/          # App principale (billets et critiques)
+├── UserCustom/      # Modèle utilisateur personnalisé 
+├── UserFollows/      # Logique des abonnements
+├── Tickets/         # Modèle des demandes de critique
 ├── static/           # Fichiers statiques (CSS, JS, images)
 ├── templates/        # Templates HTML
 ├── db.sqlite3        # Base de données SQLite
@@ -112,7 +105,7 @@ L'interface respecte les wireframes fournis avec :
 - Noms de variables explicites
 - Séparation des préoccupations
 
-## 📄 License
+## 📄 Licence
 
 Ce projet est développé dans le cadre d'un exercice de formation et n'est pas destiné à un usage commercial.
 
